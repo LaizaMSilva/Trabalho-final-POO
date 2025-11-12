@@ -1,10 +1,12 @@
 package dados;
 
+import java.io.Serializable;
 import java.time.LocalDate;
 import java.time.Period;
 import java.time.format.DateTimeFormatter;
 
-public class Ator {
+public class Ator implements Serializable {
+    private static final long serialVersionUID = 1L;
 
     private int id;
     private String nome;

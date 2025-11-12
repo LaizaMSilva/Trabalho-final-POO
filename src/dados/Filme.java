@@ -1,10 +1,13 @@
 package dados;
 
+import java.io.Serializable;
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
-public class Filme {
+public class Filme implements Serializable{
+    private static final long serialVersionUID = 1L;
+
     private int id;
     private String titulo;
     private String genero;

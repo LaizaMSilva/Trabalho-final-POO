@@ -1,6 +1,9 @@
 package dados;
 
-public class Episodio {
+import java.io.Serializable;
+
+public class Episodio implements Serializable {
+    private static final long serialVersionUID = 1L;
     private int id;
     private String titulo;
     private int numeroEpisodio;
